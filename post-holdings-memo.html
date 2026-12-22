@@ -1,20 +1,539 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Post Holdings: Sell Weetabix, Pay Down Debt, Stop Borrowing to Buy Back Stock</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;550;600;650;700&family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#f6f4ee;--white:#fffefa;--ink:#182a36;--muted:#59666c;--rule:#d9ddd5;--accent:#ac482a;--accent-soft:#f0e5da;--bar-sq:#9ba9ae;--bar-plan:#ac482a;--bar-rerate:#386250;--today:#182a36;color-scheme:light}*{box-sizing:border-box}html{scroll-padding-top:110px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 'DM Sans',sans-serif}a{color:var(--accent);text-underline-offset:4px}a:hover{color:var(--ink)}a:focus-visible,summary:focus-visible,.table-wrap:focus-visible{outline:3px solid var(--accent);outline-offset:5px}::selection{background:#efd1b7}.topbar{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--rule)}.nav{width:min(1180px,calc(100% - 80px));margin:auto;min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:13px;font-size:15px;font-weight:650;color:var(--ink);text-decoration:none}.monogram{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:var(--ink);color:var(--paper);font:14px 'DM Serif Display',serif}.navlinks{display:flex;gap:28px;font-size:13px}.navlinks a{color:var(--ink);text-decoration:none;padding:8px 0}.navlinks a:hover{text-decoration:underline}.skip{position:absolute;top:-100px;left:18px;z-index:20;padding:12px;background:var(--white)}.skip:focus{top:12px}main{width:min(840px,calc(100% - 48px));margin:auto;padding:64px 0 72px}.eyebrow{font:11px 'IBM Plex Mono',monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;margin:0 0 22px}.eyebrow:before{content:'';width:18px;height:2px;background:var(--accent)}h1,h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;letter-spacing:-.025em;line-height:1.15}h1{font-size:clamp(42px,5vw,64px);margin:0 0 22px}h1 em{color:var(--accent);font-weight:400}h2{font-size:34px;margin:60px 0 22px;padding-top:24px;border-top:1px solid var(--rule)}h3{font-size:19px;line-height:1.4;margin:32px 0 12px;letter-spacing:-.015em}p{margin:0 0 21px}.thesis{font-size:19px;line-height:1.65;color:var(--muted);margin-bottom:30px}.memo-head{display:grid;grid-template-columns:60px 1fr;gap:4px 16px;font-size:13px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:19px 0;margin:0 0 25px}.memo-head dt{color:var(--muted);font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;align-self:center}.memo-head dd{margin:0}.toc{margin:0 0 32px;padding:16px 20px;background:var(--white);border:1px solid var(--rule);border-radius:4px}.toc summary{font-size:13px;font-weight:600;cursor:pointer}.toc ol{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;margin:18px 0 4px;padding-left:20px;font-size:13px}.toc li{margin:0}.ask{background:var(--white);border:1px solid var(--rule);border-left:4px solid var(--accent);padding:26px 30px;margin:30px 0 40px;font-size:15px;line-height:1.8;border-radius:0 5px 5px 0}.ask strong{display:block;margin-bottom:12px;color:var(--accent);font:11px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase}ol.steps{padding-left:24px}ul{padding-left:22px}li{margin-bottom:14px}li::marker{color:var(--accent)}.table-wrap{overflow-x:auto;margin:24px 0;background:var(--white);border:1px solid var(--rule);border-radius:4px}table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.5;font-variant-numeric:tabular-nums}th,td{padding:13px 16px;text-align:right;border-bottom:1px solid var(--rule);vertical-align:top}th{background:#eceee6;font-weight:600}th:first-child,td:first-child{text-align:left;min-width:165px}td:not(:first-child){white-space:nowrap}thead th{border-bottom:2px solid var(--ink);min-width:105px}tr:last-child td{border-bottom:0}tr.total td{font-weight:700;border-top:2px solid var(--ink)}td.hi{background:var(--accent-soft);font-weight:700}figure{margin:30px 0;padding:22px;background:var(--white);border:1px solid var(--rule);border-radius:5px;overflow-x:auto}figure svg{display:block;width:100%;height:auto;min-width:520px}svg text{font-family:'DM Sans',sans-serif;fill:var(--ink)}svg .axis{stroke:var(--rule)}figcaption,.note{font-size:12px;line-height:1.65;color:var(--muted)}figcaption{margin-top:18px;border-top:1px solid var(--rule);padding-top:15px}.note{margin-top:-12px;margin-bottom:24px}footer{margin-top:52px;border-top:1px solid var(--rule);padding-top:22px;font-size:12px;line-height:1.7;color:var(--muted)}.memo-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:20px;font-size:13px}.memo-links a{color:var(--ink)}@media(max-width:680px){.nav{width:calc(100% - 36px);min-height:76px;gap:8px;flex-wrap:wrap;padding:12px 0}.brand{font-size:13px}.monogram{width:30px;height:30px}.navlinks{gap:18px;font-size:12px}main{width:calc(100% - 36px);padding-top:36px}h1{font-size:43px}h2{font-size:29px;margin-top:42px}.thesis{font-size:17px}.ask{padding:20px;font-size:14px}.toc ol{grid-template-columns:1fr}figure{padding:14px}.table-wrap,figure{scrollbar-width:thin}th,td{padding:10px 12px}body{font-size:15px}}@media print{@page{margin:18mm}:root{--paper:#fff;--white:#fff;--ink:#000;--muted:#444;--rule:#bbb;--accent:#6f321f}.topbar,.skip,.toc,.memo-links{display:none}main{width:100%;max-width:none;padding:0}body{font-size:10pt;line-height:1.5}h1{font-size:28pt}h2{font-size:19pt;margin-top:24pt;break-after:avoid}h3{font-size:12pt;break-after:avoid}.thesis{font-size:12pt}.ask{font-size:10pt;padding:12pt}figure,.table-wrap,.ask{break-inside:avoid}.table-wrap,figure{overflow:visible}table{font-size:8pt;table-layout:fixed}th,td,td:not(:first-child){white-space:normal;min-width:0;overflow-wrap:anywhere;padding:6pt}figure svg{min-width:0;width:100%}a{color:inherit;text-decoration:none}footer{font-size:9pt}}
-</style>
-<meta name="theme-color" content="#f6f4ee"><meta name="description" content="An independent Post Holdings investment memo by James Foehner: capital allocation, valuation scenarios, risks, and research methods."></head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Post Holdings: Sell Weetabix, Pay Down Debt, Stop Borrowing to Buy Back Stock</title>
+  <meta name="description" content="An independent Post Holdings investment memo by James Foehner: capital allocation, valuation scenarios, risks, and research methods.">
+  <link rel="canonical" href="https://jamefoehner.github.io/post-holdings-memo.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jamefoehner.github.io/post-holdings-memo.html">
+  <meta property="og:title" content="Post Holdings: A capital allocation reset — James Foehner">
+  <meta property="og:description" content="Sell Weetabix, pay down debt, and stop debt-funded buybacks. An independent investment memo.">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+
+  <!-- The memo keeps its own styles (narrower reading column + print layout). -->
+  <style>
+    :root {
+      --paper: #ffffff;
+      --white: #ffffff;
+      --ink: #14212b;
+      --muted: #5b6670;
+      --rule: #e1e5e8;
+      --accent: #14212b;
+      --accent-soft: #fdf1b8;
+      --bar-sq: #9ba9ae;
+      --bar-plan: #14212b;
+      --bar-rerate: #386250;
+      --today: #14212b;
+      color-scheme: light;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-padding-top: 110px;
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font:
+        16px/1.8 "Schibsted Grotesk",
+        sans-serif;
+    }
+    a {
+      color: var(--accent);
+      text-underline-offset: 4px;
+    }
+    a:hover {
+      color: var(--ink);
+    }
+    a:focus-visible,
+    summary:focus-visible,
+    .table-wrap:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 5px;
+    }
+    ::selection {
+      background: #fce77d;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--paper);
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav {
+      width: min(960px, calc(100% - 48px));
+      margin: auto;
+      min-height: 86px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .monogram {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--paper);
+      font:
+        14px "Schibsted Grotesk", system-ui, sans-serif;
+    }
+    .navlinks {
+      display: flex;
+      gap: 28px;
+      font-size: 13px;
+    }
+    .navlinks a {
+      color: var(--ink);
+      text-decoration: none;
+      padding: 8px 0;
+    }
+    .navlinks a:hover {
+      text-decoration: underline;
+    }
+    .skip {
+      position: absolute;
+      top: -100px;
+      left: 18px;
+      z-index: 20;
+      padding: 12px;
+      background: var(--white);
+    }
+    .skip:focus {
+      top: 12px;
+    }
+    main {
+      width: min(840px, calc(100% - 48px));
+      margin: auto;
+      padding: 64px 0 72px;
+    }
+    .eyebrow {
+      font:
+        11px "Schibsted Grotesk", system-ui, sans-serif;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--muted);
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin: 0 0 22px;
+    }
+    .eyebrow:before {
+      content: "";
+      width: 18px;
+      height: 2px;
+      background: var(--accent);
+    }
+    h1,
+    h2 {
+      font-family: "Schibsted Grotesk", system-ui, sans-serif;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+    h1 {
+      font-size: clamp(42px, 5vw, 64px);
+      margin: 0 0 22px;
+    }
+    h1 em {
+      color: var(--accent);
+      font-weight: 400;
+    }
+    h2 {
+      font-size: 34px;
+      margin: 60px 0 22px;
+      padding-top: 24px;
+      border-top: 1px solid var(--rule);
+    }
+    h3 {
+      font-size: 19px;
+      line-height: 1.4;
+      margin: 32px 0 12px;
+      letter-spacing: -0.015em;
+    }
+    p {
+      margin: 0 0 21px;
+    }
+    .thesis {
+      font-size: 19px;
+      line-height: 1.65;
+      color: var(--muted);
+      margin-bottom: 30px;
+    }
+    .memo-head {
+      display: grid;
+      grid-template-columns: 60px 1fr;
+      gap: 4px 16px;
+      font-size: 13px;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 19px 0;
+      margin: 0 0 25px;
+    }
+    .memo-head dt {
+      color: var(--muted);
+      font-family: "Schibsted Grotesk", sans-serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      align-self: center;
+    }
+    .memo-head dd {
+      margin: 0;
+    }
+    .toc {
+      margin: 0 0 32px;
+      padding: 16px 20px;
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+    }
+    .toc summary {
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .toc ol {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 32px;
+      margin: 18px 0 4px;
+      padding-left: 20px;
+      font-size: 13px;
+    }
+    .toc li {
+      margin: 0;
+    }
+    .ask {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--accent);
+      padding: 26px 30px;
+      margin: 30px 0 40px;
+      font-size: 15px;
+      line-height: 1.8;
+      border-radius: 0 5px 5px 0;
+    }
+    .ask strong {
+      display: block;
+      margin-bottom: 12px;
+      color: var(--accent);
+      font:
+        11px "Schibsted Grotesk", system-ui, sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    ol.steps {
+      padding-left: 24px;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 14px;
+    }
+    li::marker {
+      color: var(--accent);
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 24px 0;
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 13px;
+      line-height: 1.5;
+      font-variant-numeric: tabular-nums;
+    }
+    th,
+    td {
+      padding: 13px 16px;
+      text-align: right;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+    th {
+      background: #f4f6f7;
+      font-weight: 600;
+    }
+    th:first-child,
+    td:first-child {
+      text-align: left;
+      min-width: 165px;
+    }
+    td:not(:first-child) {
+      white-space: nowrap;
+    }
+    thead th {
+      border-bottom: 2px solid var(--ink);
+      min-width: 105px;
+    }
+    tr:last-child td {
+      border-bottom: 0;
+    }
+    tr.total td {
+      font-weight: 700;
+      border-top: 2px solid var(--ink);
+    }
+    td.hi {
+      background: var(--accent-soft);
+      font-weight: 700;
+    }
+    figure {
+      margin: 30px 0;
+      padding: 22px;
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+    figure svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      min-width: 520px;
+    }
+    svg text {
+      font-family: "Schibsted Grotesk", sans-serif;
+      fill: var(--ink);
+    }
+    svg .axis {
+      stroke: var(--rule);
+    }
+    figcaption,
+    .note {
+      font-size: 12px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+    figcaption {
+      margin-top: 18px;
+      border-top: 1px solid var(--rule);
+      padding-top: 15px;
+    }
+    .note {
+      margin-top: -12px;
+      margin-bottom: 24px;
+    }
+    footer {
+      margin-top: 52px;
+      border-top: 1px solid var(--rule);
+      padding-top: 22px;
+      font-size: 12px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .memo-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      margin-top: 20px;
+      font-size: 13px;
+    }
+    .memo-links a {
+      color: var(--ink);
+    }
+    @media (max-width: 680px) {
+      .nav {
+        width: calc(100% - 36px);
+        min-height: 76px;
+        gap: 8px;
+        flex-wrap: wrap;
+        padding: 12px 0;
+      }
+      .brand {
+        font-size: 13px;
+      }
+      .monogram {
+        width: 30px;
+        height: 30px;
+      }
+      .navlinks {
+        gap: 18px;
+        font-size: 12px;
+      }
+      main {
+        width: calc(100% - 36px);
+        padding-top: 36px;
+      }
+      h1 {
+        font-size: 43px;
+      }
+      h2 {
+        font-size: 29px;
+        margin-top: 42px;
+      }
+      .thesis {
+        font-size: 17px;
+      }
+      .ask {
+        padding: 20px;
+        font-size: 14px;
+      }
+      .toc ol {
+        grid-template-columns: 1fr;
+      }
+      figure {
+        padding: 14px;
+      }
+      .table-wrap,
+      figure {
+        scrollbar-width: thin;
+      }
+      th,
+      td {
+        padding: 10px 12px;
+      }
+      body {
+        font-size: 15px;
+      }
+    }
+        /* Simple portfolio look (overrides the rules above) */
+    body { line-height: 1.7; }
+    h1, h2, h3 { font-weight: 700; letter-spacing: -0.01em; }
+    h1 { font-size: clamp(32px, 4.5vw, 40px); line-height: 1.25; }
+    h1 { font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; }
+    h1 em { font-style: normal; color: inherit; font-weight: 800; }
+    a { text-decoration-color: #9aa5ae; }
+    a:hover { color: var(--ink); text-decoration-color: var(--ink); background: linear-gradient(transparent 55%, #fce77d 55%); }
+    .ask { border-left-color: #fce77d; }
+    .ask strong { color: var(--ink); }
+    thead th { background: transparent; }
+    h2 { font-size: 26px; }
+    .brand { font-size: 16px; font-weight: 700; }
+    .eyebrow,
+    .ask strong,
+    .memo-head dt {
+      text-transform: none;
+      letter-spacing: 0;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .ask strong { font-weight: 600; }
+    .eyebrow { margin-bottom: 8px; }
+    .eyebrow:before { display: none; }
+
+    @media print {
+      @page {
+        margin: 18mm;
+      }
+      :root {
+        --paper: #fff;
+        --white: #fff;
+        --ink: #000;
+        --muted: #444;
+        --rule: #bbb;
+        --accent: #6f321f;
+      }
+      .topbar,
+      .skip,
+      .toc,
+      .memo-links {
+        display: none;
+      }
+      main {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+      }
+      body {
+        font-size: 10pt;
+        line-height: 1.5;
+      }
+      h1 {
+        font-size: 28pt;
+      }
+      h2 {
+        font-size: 19pt;
+        margin-top: 24pt;
+        break-after: avoid;
+      }
+      h3 {
+        font-size: 12pt;
+        break-after: avoid;
+      }
+      .thesis {
+        font-size: 12pt;
+      }
+      .ask {
+        font-size: 10pt;
+        padding: 12pt;
+      }
+      figure,
+      .table-wrap,
+      .ask {
+        break-inside: avoid;
+      }
+      .table-wrap,
+      figure {
+        overflow: visible;
+      }
+      table {
+        font-size: 8pt;
+        table-layout: fixed;
+      }
+      th,
+      td,
+      td:not(:first-child) {
+        white-space: normal;
+        min-width: 0;
+        overflow-wrap: anywhere;
+        padding: 6pt;
+      }
+      figure svg {
+        min-width: 0;
+        width: 100%;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      footer {
+        font-size: 9pt;
+      }
+    }
+  </style>
+</head>
 <body>
-<a class="skip" href="#memo">Skip to investment memo</a><header class="topbar"><nav class="nav" aria-label="Main navigation"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">JF</span>James Foehner</a><div class="navlinks"><a href="index.html#work">Portfolio</a><a href="activist-case-study.html">Case study</a><a href="index.html#contact">Get in touch ↗</a></div></nav></header>
+<a class="skip" href="#memo">Skip to investment memo</a>
+
+<header class="topbar">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="index.html">James Foehner</a>
+    <div class="navlinks">
+      <a href="index.html#projects">← Back to portfolio</a>
+      <a href="activist-case-study.html">Case study</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
 <main id="memo">
-<p class="eyebrow">Investment research / NYSE: POST</p>
+<p class="eyebrow">Investment memo · NYSE: POST</p>
 <h1>Post Holdings.<br><em>A capital allocation reset.</em></h1>
 
 <dl class="memo-head">
@@ -25,7 +544,22 @@
 
 <p class="thesis">Post Holdings is borrowing to buy back a stock the market has discounted for more than a decade. It should sell Weetabix, pay down debt, and stop debt-funded buybacks.</p>
 
-<details class="toc"><summary>In this memo</summary><ol><li><a href="#summary">Summary</a></li><li><a href="#how-we-found-post">How we found Post</a></li><li><a href="#the-business">The business</a></li><li><a href="#what-is-wrong">What is wrong</a></li><li><a href="#our-plan">Our plan</a></li><li><a href="#what-the-plan-is-worth">What the plan is worth</a></li><li><a href="#what-we-tested-and-the-strongest-argument-against-us">What we tested, and the strongest argument against us</a></li><li><a href="#risks-and-how-management-may-respond">Risks and how management may respond</a></li><li><a href="#why-now">Why now</a></li><li><a href="#appendix-method-and-sources">Appendix: method and sources</a></li></ol></details>
+<details class="toc">
+  <summary>In this memo</summary>
+  <ol>
+    <li><a href="#summary">Summary</a></li>
+    <li><a href="#how-we-found-post">How we found Post</a></li>
+    <li><a href="#the-business">The business</a></li>
+    <li><a href="#what-is-wrong">What is wrong</a></li>
+    <li><a href="#our-plan">Our plan</a></li>
+    <li><a href="#what-the-plan-is-worth">What the plan is worth</a></li>
+    <li><a href="#what-we-tested-and-the-strongest-argument-against-us">What we tested, and the strongest argument against us</a></li>
+    <li><a href="#risks-and-how-management-may-respond">Risks and how management may respond</a></li>
+    <li><a href="#why-now">Why now</a></li>
+    <li><a href="#appendix-method-and-sources">Appendix: method and sources</a></li>
+  </ol>
+</details>
+
 <div class="ask">
   <strong>Recommendation</strong>
   Build a position in Post Holdings (NYSE: POST) at about $77 per share and push the board for four changes: sell Weetabix, direct free cash flow to debt reduction until leverage reaches 3.5x, put capital allocation under independent board oversight, and evaluate a separation of Foodservice once leverage is lower. Holding today's valuation multiple, the plan is worth about $111 per share by the end of fiscal 2029 (about 13% a year), and in a downside case where earnings shrink it is worth $81 versus $76 for the current strategy. A Foodservice spin-off could add more, but the historical record for spin-offs this large is mixed, so we do not count on it.
@@ -249,7 +783,14 @@
   <li>Compustat and CRSP via Wharton Research Data Services; SEC EDGAR</li>
 </ul>
 
-<footer>Prepared as an independent student research project. Not investment advice. Figures are estimates from public information as of October 13, 2026.<div class="memo-links"><a href="index.html#work">← Back to portfolio</a><a href="activist-case-study.html">Explore the research case study ↗</a><a href="#memo">Back to top ↑</a></div></footer>
+<footer>
+  Prepared as an independent student research project. Not investment advice. Figures are estimates from public information as of October 13, 2026.
+  <div class="memo-links">
+    <a href="index.html#projects">← Back to portfolio</a>
+    <a href="activist-case-study.html">Read the research case study</a>
+    <a href="#memo">Back to top ↑</a>
+  </div>
+</footer>
 </main>
 </body>
 </html>

@@ -1,49 +1,1147 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>James Foehner — Data Science &amp; Financial Research</title>
-<meta name="description" content="James Foehner builds machine learning models, AI tools, and financial research pipelines. Northeastern University, May 2027. Explore projects, research, and live applications.">
-<link rel="canonical" href="https://jamefoehner.github.io/">
-<meta property="og:title" content="James Foehner — Data Science &amp; Financial Research"><meta property="og:description" content="Machine learning, applied AI, and investment research. Explore the models, live app, and evidence behind my work."><meta property="og:type" content="website"><meta property="og:url" content="https://jamefoehner.github.io/">
-<meta name="theme-color" content="#f6f4ee">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#f6f4ee;--white:#fffefa;--ink:#182a36;--muted:#59666c;--line:#d9ddd5;--accent:#ac482a;--soft:#eceee6;--green:#386250;color-scheme:light}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 'DM Sans',sans-serif}a{color:inherit;text-underline-offset:5px}a:hover{color:var(--accent)}a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:6px}::selection{background:#efd1b7}.wrap{width:min(1180px,calc(100% - 80px));margin:auto}.mono,.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--muted);margin:0 0 22px}.eyebrow:before{content:'';width:18px;height:2px;background:var(--accent)}h1,h2,h3,p{margin-top:0}h1,h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.035em}h3{line-height:1.25;letter-spacing:-.025em;font-weight:600}p{color:var(--muted)}.skip{position:absolute;left:20px;top:-100px;background:var(--white);padding:12px;z-index:20}.skip:focus{top:12px}.topbar{border-bottom:1px solid var(--line);background:var(--paper)}.nav{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:13px;font-size:15px;font-weight:650;text-decoration:none}.monogram{background:var(--ink);color:var(--paper);display:grid;place-items:center;width:36px;height:36px;font:14px 'DM Serif Display',serif;border-radius:50%}.navlinks{display:flex;gap:30px;align-items:center;font-size:13px}.navlinks a{text-decoration:none}.navlinks .nav-contact{border-bottom:1px solid var(--ink);padding-bottom:3px}.hero{padding:84px 0 64px;display:grid;grid-template-columns:1.35fr .65fr;gap:75px;align-items:end}.hero h1{font-size:clamp(52px,6.5vw,86px);margin-bottom:26px}.hero h1 em{color:var(--accent);font-weight:400}.hero-copy{max-width:555px;font-size:18px;line-height:1.65;margin-bottom:28px}.buttons{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.button{display:inline-flex;gap:25px;align-items:center;justify-content:space-between;padding:13px 20px;background:var(--ink);color:var(--white);font-size:13px;font-weight:550;text-decoration:none;border:1px solid var(--ink);border-radius:3px;transition:background .2s,transform .2s}.button:hover{color:var(--white);background:#304652;transform:translateY(-2px)}.button.secondary{background:transparent;color:var(--ink);border-color:#bac2be}.button.secondary:hover{background:var(--soft)}.hero-note{border-top:2px solid var(--ink);padding-top:24px;margin-bottom:4px}.status{font-size:12px;color:var(--green);display:flex;gap:8px;align-items:center;margin-bottom:25px}.status:before{content:'';height:7px;width:7px;border-radius:50%;background:var(--green)}.hero-note h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin-bottom:15px}.hero-note p{font-size:14px;line-height:1.7}.hero-note .location{margin:26px 0 0;font-size:11px;color:var(--muted)}.discipline{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px}.discipline span:last-child{color:var(--ink)}section{padding:80px 0;scroll-margin-top:20px}.section-head{display:flex;justify-content:space-between;gap:35px;align-items:end;margin-bottom:35px}.section-head .eyebrow{margin-bottom:14px}.section-head h2{font-size:45px;margin-bottom:0}.section-head>p{max-width:350px;font-size:14px;margin:0}.feature{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:var(--white);border-radius:6px;overflow:hidden}.feature-copy{padding:42px}.project-index{color:var(--accent);margin-bottom:24px;display:block}.feature h3{font-size:31px;max-width:390px;margin-bottom:18px}.feature-copy>p{font-size:15px;max-width:440px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin:24px 0}.tags span{font:10px 'IBM Plex Mono',monospace;color:var(--muted);padding:6px 9px;background:var(--soft);border-radius:3px}.text-links{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;font-weight:550}.feature-visual{background:#e9ede5;padding:40px;display:flex;flex-direction:column;justify-content:center}.chart-head{display:flex;align-items:start;justify-content:space-between;gap:16px;margin-bottom:22px}.chart-head h4{font-size:16px;font-weight:550;line-height:1.4;max-width:250px;margin:0}.chart-head .mono{font-size:10px;color:var(--muted);white-space:nowrap}.bar-row{display:grid;grid-template-columns:105px 1fr 35px;align-items:center;gap:12px;margin:19px 0;font-size:12px}.bar-track{height:20px;border-left:1px solid #b2bcb2;background:repeating-linear-gradient(to right,transparent,transparent calc(33.333% - 1px),#d4dbd1 calc(33.333% - 1px),#d4dbd1 33.333%)}.bar{height:100%;background:#9baea2;width:var(--w)}.bar-row.best .bar{background:var(--accent)}.bar-row.best{font-weight:650}.bar-row b{font-family:'IBM Plex Mono',monospace;font-size:12px}.chart-note{font-size:11px;line-height:1.6;margin:22px 0 0;padding-top:16px;border-top:1px solid #cbd3c8}.metrics{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-top:0;border-radius:0 0 5px 5px;background:var(--white)}.metric{padding:25px 30px;border-right:1px solid var(--line)}.metric:last-child{border:0}.metric strong{display:block;font-family:'DM Serif Display',serif;font-size:32px;font-weight:400;line-height:1.2}.metric span{display:block;font-size:12px;color:var(--muted);margin-top:7px}.monitor{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-top:55px}.monitor h3{font-size:30px;margin-bottom:15px}.monitor p{font-size:15px}.app-frame{background:#e2e7e2;border:1px solid #d0d8d0;padding:18px;border-radius:6px;display:block;transition:transform .2s}.app-frame:hover{transform:translateY(-3px)}.frame-title{font:10px 'IBM Plex Mono',monospace;display:flex;justify-content:space-between;gap:12px;color:var(--muted);padding:0 0 14px}.app-frame img{width:100%;height:auto;display:block;border-radius:3px;border:1px solid #d2d8d1}.monitor-stats{display:flex;gap:30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin:22px 0}.monitor-stats strong{font-size:23px;display:block;line-height:1.3;font-weight:500}.monitor-stats span{font-size:11px;color:var(--muted)}.tiny{font-size:12px!important;line-height:1.6}.research{background:var(--ink);color:var(--paper)}.research .eyebrow,.research p{color:#bbc6c9}.research .eyebrow:before{background:#e99973}.research-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #41515a;border-bottom:1px solid #41515a}.research-card{padding:30px 28px 30px 0;border-right:1px solid #41515a;display:flex;flex-direction:column;align-items:start}.research-card+ .research-card{padding-left:28px}.research-card:last-child{border:0;padding-right:0}.research-card .mono{color:#e99973;font-size:10px;margin-bottom:26px}.research-card h3{font-size:22px;line-height:1.3;margin-bottom:16px}.research-card p{font-size:14px}.research-card .finding{margin:8px 0 20px;color:var(--paper);font-size:13px;line-height:1.65}.research-card a{margin-top:auto;font-size:12px;color:var(--paper)}.research-card a:hover{color:#e99973}.more-projects{padding-bottom:0}.project-row{display:grid;grid-template-columns:150px 1fr 210px;gap:35px;padding:30px 0;border-top:1px solid var(--line)}.project-row:last-child{border-bottom:1px solid var(--line)}.project-row>.mono{color:var(--muted);font-size:10px;padding-top:5px}.project-row h3{font-size:22px;margin-bottom:10px}.project-row p{font-size:14px;max-width:650px;margin-bottom:0}.project-row .tags{margin:5px 0;align-content:start}.about{display:grid;grid-template-columns:1fr 1fr;gap:75px}.about h2{font-size:43px;margin-bottom:25px}.about p{font-size:15px}.education{margin-top:30px;border-top:1px solid var(--line);padding-top:24px}.education strong{font-size:15px;font-weight:550}.education p{font-size:13px;margin:7px 0}.skill-row{border-top:1px solid var(--line);padding:20px 0}.skill-row:last-child{border-bottom:1px solid var(--line)}.skill-row h3{font-size:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-weight:500}.skill-row p{font-size:14px;margin:0}.contact{padding:55px 0;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:35px}.contact h2{font-size:42px;margin:0 0 12px}.contact p{margin:0;font-size:14px}.contact .buttons{justify-content:end}.footer{border-top:1px solid var(--line);padding:25px 0 35px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.footer div{display:flex;gap:22px}.footer a{text-decoration:none}
-@media(min-width:1500px){.hero{padding-top:110px;padding-bottom:85px}}
-@media(max-width:950px){.wrap{width:calc(100% - 48px)}.hero{gap:40px;grid-template-columns:1.2fr .8fr}.hero h1{font-size:62px}.feature-copy,.feature-visual{padding:28px}.bar-row{grid-template-columns:90px 1fr 30px;gap:8px;font-size:11px}.monitor{gap:30px}.project-row{grid-template-columns:120px 1fr}.project-row .tags{grid-column:2}.about{gap:40px}.contact{align-items:start;flex-direction:column}.contact .buttons{justify-content:start}}
-@media(max-width:680px){.wrap{width:calc(100% - 36px)}.nav{min-height:74px;gap:12px;flex-wrap:wrap;padding:16px 0}.brand{font-size:14px}.navlinks{gap:17px;font-size:12px}.navlinks .nav-contact{display:none}.hero{grid-template-columns:1fr;padding:48px 0 35px;gap:35px}.hero h1{font-size:clamp(45px,12vw,67px);max-width:550px}.hero-copy{font-size:16px}.hero-note{display:grid;grid-template-columns:1fr;gap:0}.hero-note h2{font-size:25px}.hero-note p{margin-bottom:8px}.hero-note .location{margin-top:12px}.status{margin-bottom:15px}.discipline{flex-wrap:wrap;gap:8px;font-size:9px}.discipline span:last-child{width:100%}section{padding:55px 0}.section-head{display:block;margin-bottom:26px}.section-head h2{font-size:36px}.section-head>p{margin-top:15px}.feature,.monitor,.about{grid-template-columns:1fr}.feature-copy{padding:27px 24px}.feature-visual{padding:28px 24px}.feature h3{font-size:28px}.metrics{grid-template-columns:1fr}.metric{border-right:0;border-bottom:1px solid var(--line);padding:18px 24px;display:flex;align-items:center;gap:20px}.metric strong{font-size:28px;min-width:90px}.metric span{margin:0}.monitor{gap:25px;margin-top:40px}.monitor .app-frame{order:2}.monitor h3{font-size:28px}.research-grid{grid-template-columns:1fr}.research-card,.research-card+ .research-card{padding:28px 0;border-right:0;border-bottom:1px solid #41515a}.research-card .mono{margin-bottom:14px}.research-card h3{font-size:24px}.project-row{grid-template-columns:1fr;gap:10px;padding:25px 0}.project-row .tags{grid-column:1;margin-top:8px}.about{gap:30px}.about h2,.contact h2{font-size:36px}.footer{flex-direction:column;gap:10px}.contact .buttons{width:100%}.button{gap:18px}.contact .button{font-size:12px}.mono{overflow-wrap:anywhere}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-.topbar{position:sticky;top:0;z-index:10}.navlinks a{min-height:36px;display:inline-flex;align-items:center}.routes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:32px 0 0}.route{padding:25px 28px;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:4px;background:var(--white)}.route:last-child{border-top-color:var(--green)}.route .mono{color:var(--muted);font-size:10px}.route h2{font-family:'DM Sans',sans-serif;font-size:20px;font-weight:600;letter-spacing:-.02em;margin:10px 0}.route p{font-size:13px;margin-bottom:16px;max-width:450px}.route .text-links{gap:10px 22px;font-size:12px}.method-note{border-bottom:1px solid var(--line);padding:18px 0;font-size:13px;color:var(--muted)}.method-note summary{cursor:pointer;color:var(--ink);font-weight:550;padding:5px 0}.method-note p{margin:12px 0;max-width:820px}.method-note strong{color:var(--ink)}.monitor{scroll-margin-top:115px}.contact .buttons{max-width:530px}.navlinks a:hover{text-decoration:underline}.route a{display:inline-block;padding:4px 0}@media(max-width:680px){.routes{grid-template-columns:1fr;gap:14px;margin-top:24px}.route{padding:22px}.nav{min-height:66px;padding:10px 0}.navlinks{gap:15px}.navlinks .nav-contact{display:inline-flex}.navlinks a{min-height:36px}.navlinks .nav-contact{border:0}.brand{font-size:13px}.monogram{width:30px;height:30px}.contact .buttons{justify-content:start}.contact .button{flex:1 1 auto}.monitor{scroll-margin-top:145px}html{scroll-padding-top:120px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>James Foehner — Portfolio</title>
+  <meta name="description" content="James Foehner builds machine learning models, AI tools, and financial research pipelines. Northeastern University, May 2027. Explore projects, research, and live applications.">
+  <link rel="canonical" href="https://jamefoehner.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamefoehner.github.io/">
+  <meta property="og:title" content="James Foehner — Portfolio">
+  <meta property="og:description" content="Machine learning, applied AI, and investment research projects.">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+  <style>
+    /* ==========================================================================
+       James Foehner — portfolio styles
+       Shared by index.html and activist-case-study.html.
+
+       Look: clean white page, one grotesk typeface (Schibsted Grotesk),
+       deep slate ink, and a highlighter yellow used only to mark key results —
+       the way an analyst marks up a filing.
+       ========================================================================== */
+
+    :root {
+      --bg: #ffffff;
+      --panel: #f4f6f7;
+      --ink: #14212b;
+      --muted: #5b6670;
+      --line: #e1e5e8;
+      --strong-line: #14212b;
+      --mark: #fce77d;
+      --bar: #c3cbd2;
+
+      --font: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+      color-scheme: light;
+    }
+
+    /* Base
+       ========================================================================== */
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 17px/1.6 var(--font);
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, p {
+      margin-top: 0;
+    }
+
+    h1, h2, h3, h4 {
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+      text-decoration-color: #9aa5ae;
+    }
+
+    a:hover {
+      text-decoration-color: var(--ink);
+      background: linear-gradient(transparent 55%, var(--mark) 55%);
+    }
+
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    ::selection {
+      background: var(--mark);
+    }
+
+    /* Highlighter mark for key figures */
+    mark,
+    .mark {
+      padding: 0 0.15em;
+      background: linear-gradient(transparent 12%, var(--mark) 12%, var(--mark) 88%, transparent 88%);
+      color: inherit;
+    }
+
+    .wrap {
+      width: min(1080px, calc(100% - 64px));
+      margin: 0 auto;
+    }
+
+    .skip {
+      position: absolute;
+      left: 16px;
+      top: -100px;
+      z-index: 20;
+      padding: 10px 14px;
+      background: var(--bg);
+    }
+
+    .skip:focus {
+      top: 12px;
+    }
+
+    /* Navigation
+       ========================================================================== */
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      background: none;
+    }
+
+    .navlinks {
+      display: flex;
+      gap: 28px;
+      font-size: 15px;
+    }
+
+    .navlinks a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .navlinks a:hover {
+      color: var(--ink);
+      background: none;
+    }
+
+    /* Small label above a title (e.g. "Applied AI") */
+    .eyebrow {
+      margin-bottom: 8px;
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    /* Buttons & links
+       ========================================================================== */
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 11px 20px;
+      background: var(--ink);
+      color: #fff;
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: #26394a;
+      border-color: #26394a;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--ink);
+    }
+
+    .button.secondary:hover {
+      background: var(--mark);
+      border-color: var(--ink);
+    }
+
+    .text-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 22px;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .tags {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tags span:not(:last-child)::after {
+      content: ', ';
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 400;
+    }
+
+    .note {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    /* Sections: title on the left, content on the right
+       ========================================================================== */
+
+    .section {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 48px;
+      padding: 72px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-title h2 {
+      position: sticky;
+      top: 96px;
+      font-size: 26px;
+    }
+
+    .section-title p {
+      font-size: 15px;
+    }
+
+    /* Intro
+       ========================================================================== */
+
+    .hero {
+      padding: 96px 0 80px;
+    }
+
+    .hero h1 {
+      margin-bottom: 24px;
+      font-size: clamp(48px, 8vw, 96px);
+      font-weight: 800;
+      line-height: 0.95;
+      letter-spacing: -0.045em;
+    }
+
+    .hero .lead {
+      max-width: 640px;
+      margin-bottom: 28px;
+      color: var(--ink);
+      font-size: 22px;
+      line-height: 1.45;
+      letter-spacing: -0.01em;
+    }
+
+    .hero .status {
+      margin: 28px 0 0;
+      font-size: 15px;
+    }
+
+    .status::before {
+      content: '';
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-right: 8px;
+      border-radius: 50%;
+      background: #2f9e64;
+      vertical-align: 1px;
+    }
+
+    /* Key results row */
+    .results {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      margin-top: 64px;
+      border-top: 2px solid var(--strong-line);
+    }
+
+    .result {
+      padding: 20px 24px 0 0;
+    }
+
+    .result + .result {
+      padding-left: 24px;
+      border-left: 1px solid var(--line);
+    }
+
+    .result strong {
+      display: inline-block;
+      margin-bottom: 6px;
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    .result p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    /* Projects
+       ========================================================================== */
+
+    .project + .project {
+      margin-top: 72px;
+      padding-top: 56px;
+      border-top: 1px solid var(--line);
+    }
+
+    .project h3 {
+      margin-bottom: 12px;
+      font-size: 32px;
+      letter-spacing: -0.03em;
+    }
+
+    .project > p {
+      max-width: 660px;
+      font-size: 18px;
+    }
+
+    .figure {
+      margin: 28px 0 20px;
+      padding: 28px;
+      background: var(--panel);
+      border-radius: 14px;
+    }
+
+    /* Bar chart */
+    .chart-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .chart-head h4 {
+      margin: 0;
+      font-size: 17px;
+      letter-spacing: -0.01em;
+    }
+
+    .chart-head .date {
+      white-space: nowrap;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 170px 1fr 56px;
+      align-items: center;
+      gap: 16px;
+      margin: 12px 0;
+      font-size: 15px;
+    }
+
+    .bar-row b {
+      text-align: right;
+      font-weight: 600;
+    }
+
+    .bar-track {
+      height: 22px;
+    }
+
+    .bar {
+      width: var(--w);
+      height: 100%;
+      background: var(--bar);
+      border-radius: 3px;
+    }
+
+    .bar-row.best {
+      font-weight: 700;
+    }
+
+    .bar-row.best .bar {
+      background: var(--ink);
+    }
+
+    .bar-row.best b {
+      font-weight: 800;
+    }
+
+    .figure .note {
+      margin: 18px 0 0;
+    }
+
+    /* Stats under a project */
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 40px;
+      margin: 0 0 20px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .stats li {
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .stats strong {
+      display: block;
+      color: var(--ink);
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .method-note {
+      margin: 0 0 24px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .method-note summary {
+      color: var(--ink);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .method-note p {
+      max-width: 720px;
+      margin: 10px 0;
+      font-size: 15px;
+    }
+
+    .method-note strong {
+      color: var(--ink);
+    }
+
+    .screenshot {
+      display: block;
+      margin: 28px 0 20px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(20, 33, 43, 0.06), 0 12px 32px -12px rgba(20, 33, 43, 0.18);
+    }
+
+    .screenshot:hover {
+      background: none;
+    }
+
+    .screenshot img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Research list */
+    .study {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 240px;
+      gap: 32px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .study:first-child {
+      padding-top: 0;
+    }
+
+    .study:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .study h3 {
+      margin-bottom: 8px;
+      font-size: 22px;
+    }
+
+    .study p {
+      margin-bottom: 10px;
+    }
+
+    .study .finding {
+      margin: 0;
+      padding-left: 16px;
+      border-left: 3px solid var(--mark);
+      color: var(--ink);
+      font-size: 15px;
+    }
+
+    /* Other projects */
+    .row {
+      display: grid;
+      grid-template-columns: 140px minmax(0, 1fr);
+      gap: 24px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .row:first-child {
+      padding-top: 0;
+    }
+
+    .row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .row .date {
+      padding-top: 3px;
+    }
+
+    .row h3 {
+      margin-bottom: 6px;
+      font-size: 20px;
+    }
+
+    .row p {
+      margin-bottom: 8px;
+    }
+
+    .row .tags {
+      margin: 0;
+    }
+
+    /* About */
+    .about-text p {
+      max-width: 660px;
+      color: var(--ink);
+      font-size: 19px;
+      line-height: 1.55;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px 40px;
+      margin-top: 40px;
+    }
+
+    .facts h4 {
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+
+    .facts p {
+      margin: 0;
+      font-size: 15px;
+    }
+
+    /* Contact */
+    .contact-email {
+      display: inline-block;
+      margin: 4px 0 20px;
+      font-size: clamp(26px, 4.5vw, 44px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      overflow-wrap: anywhere;
+    }
+
+    /* Footer */
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 28px 0 44px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer div {
+      display: flex;
+      gap: 22px;
+    }
+
+    .footer a {
+      color: var(--muted);
+    }
+
+    /* Case study page
+       ========================================================================== */
+
+    .case-hero {
+      padding: 80px 0 40px;
+    }
+
+    .case-hero h1 {
+      max-width: 820px;
+      margin-bottom: 20px;
+      font-size: clamp(40px, 6vw, 64px);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+
+    .case-hero .lead {
+      max-width: 680px;
+      margin-bottom: 28px;
+      color: var(--ink);
+      font-size: 20px;
+      line-height: 1.5;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 2px solid var(--strong-line);
+    }
+
+    .metric {
+      padding: 20px 24px 0 0;
+    }
+
+    .metric + .metric {
+      padding-left: 24px;
+      border-left: 1px solid var(--line);
+    }
+
+    .metric strong {
+      display: inline-block;
+      margin-bottom: 4px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .metric span {
+      display: block;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .case-body {
+      display: grid;
+      grid-template-columns: 200px minmax(0, 1fr);
+      gap: 56px;
+      padding: 64px 0 72px;
+    }
+
+    .case-aside {
+      font-size: 15px;
+    }
+
+    .case-aside > div {
+      position: sticky;
+      top: 96px;
+    }
+
+    .case-aside h4 {
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+
+    .case-aside .tags {
+      margin: 12px 0;
+    }
+
+    .case-aside a {
+      display: block;
+      margin: 8px 0;
+    }
+
+    .case-text {
+      max-width: 720px;
+    }
+
+    .case-text section {
+      padding: 0 0 48px;
+    }
+
+    .case-text h2 {
+      margin-bottom: 14px;
+      font-size: 28px;
+    }
+
+    .case-text p {
+      font-size: 17px;
+    }
+
+    .callout {
+      margin: 24px 0;
+      padding: 18px 22px;
+      background: var(--panel);
+      border-left: 4px solid var(--mark);
+      border-radius: 0 10px 10px 0;
+    }
+
+    .callout p {
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      margin: 20px 0;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+
+    th,
+    td {
+      padding: 12px 14px 12px 0;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+
+    thead th {
+      border-bottom: 2px solid var(--strong-line);
+      font-weight: 700;
+    }
+
+    td:first-child {
+      font-weight: 600;
+    }
+
+    /* Responsive
+       ========================================================================== */
+
+    @media (max-width: 860px) {
+      .section,
+      .case-body {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .section-title h2,
+      .case-aside > div {
+        position: static;
+      }
+
+      .study {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      th,
+      td {
+        min-width: 120px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        font-size: 16px;
+      }
+
+      .wrap {
+        width: calc(100% - 36px);
+      }
+
+      .nav {
+        flex-wrap: wrap;
+        gap: 2px 16px;
+        padding: 12px 0;
+      }
+
+      .navlinks {
+        gap: 18px;
+        font-size: 14px;
+      }
+
+      .hero {
+        padding: 56px 0 48px;
+      }
+
+      .hero .lead {
+        font-size: 19px;
+      }
+
+      .results,
+      .metrics {
+        grid-template-columns: 1fr;
+        margin-top: 40px;
+      }
+
+      .result,
+      .result + .result,
+      .metric,
+      .metric + .metric {
+        padding: 16px 0;
+        border-left: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .result strong {
+        font-size: 34px;
+      }
+
+      .result:last-child,
+      .metric:last-child {
+        border-bottom: 0;
+      }
+
+      .chart-head {
+        display: block;
+      }
+
+      .chart-head h4 {
+        margin-bottom: 4px;
+      }
+
+      .section {
+        padding: 52px 0;
+      }
+
+      .project h3 {
+        font-size: 26px;
+      }
+
+      .project > p {
+        font-size: 17px;
+      }
+
+      .figure {
+        padding: 20px;
+      }
+
+      .bar-row {
+        grid-template-columns: 96px 1fr 44px;
+        gap: 10px;
+        font-size: 14px;
+      }
+
+      .row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .facts {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .footer {
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
 </head>
 <body>
-<a class="skip" href="#work">Skip to projects</a>
-<header class="topbar"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="#"><span class="monogram" aria-hidden="true">JF</span>James Foehner</a><div class="navlinks"><a href="#work">Work</a><a href="#research">Research</a><a href="#about">About</a><a class="nav-contact" href="#contact">Get in touch ↗</a></div></nav></header>
-<main>
-<div class="wrap">
-<div class="hero"><div><p class="eyebrow">Data science · AI · Financial research</p><h1>Turning data into<br><em>better questions.</em><br>And useful tools.</h1><p class="hero-copy">I’m James, a data science student at Northeastern. I build machine learning models and AI tools to investigate markets, test ideas, and make research easier to use.</p><div class="buttons"><a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button secondary" href="James_Foehner_Resume.pdf">View résumé <span aria-hidden="true">↗</span></a></div></div><aside class="hero-note"><div class="status">Seeking full-time roles · May 2027</div><h2>From an SEC filing<br>to an investment thesis.</h2><p>My latest work connects an activist-target screener, a valuation case study, and a live app that reads new filings.</p><a href="activist-case-study.html" style="font-size:13px;font-weight:550">Follow the research →</a><p class="location mono">Based in Boston, MA<br>Northeastern University / Class of 2027</p></aside></div>
-<div class="discipline mono"><span>Build the pipeline.</span><span>Test the model.</span><span>Question the result.</span><span>Selected work / 2025–2026</span></div>
-<div class="routes" aria-label="Explore by interest"><article class="route"><span class="mono">Explore / AI &amp; data science</span><h2>From raw filings to working AI.</h2><p>Start with the live application, then explore model evaluation, fine-tuning, and what failed along the way.</p><div class="text-links"><a href="#monitor">Applied AI project ↓</a><a href="#research">Model research ↓</a></div></article><article class="route"><span class="mono">Explore / Investment analytics</span><h2>From a screen to a tested thesis.</h2><p>Follow the research pipeline through company selection, historical evidence, and the Post Holdings valuation.</p><div class="text-links"><a href="activist-case-study.html">Research case study ↗</a><a href="post-holdings-memo.html">Investment memo ↗</a></div></article></div>
-<section id="work"><div class="section-head"><div><p class="eyebrow">01 / Selected work</p><h2>Research, built into something.</h2></div><p>Projects that move from raw data to a tested model, a clear argument, or a working application.</p></div>
-<article class="feature"><div class="feature-copy"><span class="project-index mono">01 — Predictive modeling &amp; investment research</span><h3>Finding the next<br>activist target.</h3><p>A research pipeline built from SEC filings and WRDS data. I screened companies for activist interest, tested the historical returns, and used the model to develop a Post Holdings investment thesis.</p><div class="tags"><span>Python</span><span>SQL</span><span>CRSP / Compustat</span><span>Excel</span></div><div class="text-links"><a href="activist-case-study.html">Case study ↗</a><a href="https://github.com/jamefoehner/activist-target-screener">Code ↗</a><a href="post-holdings-memo.html">Investment memo ↗</a><a href="https://github.com/jamefoehner/activist-target-screener/tree/main/case_study">Excel model ↗</a></div></div><div class="feature-visual"><div class="chart-head"><h4>Future targets captured<br>in the top-ranked 10%</h4><span class="mono">Out of sample<br>2016–2025</span></div><div role="img" aria-label="Targets captured in the top 10 percent: random selection 10 percent, size-only baseline 5 percent, logistic regression 19 percent, gradient boosting 27 percent."><div class="bar-row"><span>Random</span><div class="bar-track"><div class="bar" style="--w:33.333%"></div></div><b>10%</b></div><div class="bar-row"><span>Size only</span><div class="bar-track"><div class="bar" style="--w:16.667%"></div></div><b>5%</b></div><div class="bar-row"><span>Logistic</span><div class="bar-track"><div class="bar" style="--w:63.333%"></div></div><b>19%</b></div><div class="bar-row best"><span>Grad. boosting</span><div class="bar-track"><div class="bar" style="--w:90%"></div></div><b>27%</b></div></div><p class="chart-note">Walk-forward evaluation · AUC 0.73<br>27,834 test company-years. Features use information available at the time, with a one-year gap between training and test data.</p></div></article>
-<div class="metrics"><div class="metric"><strong>+7.0%</strong><span>Three-day return vs. market<br>227 campaigns · t = 13.3</span></div><div class="metric"><strong>7th</strong><span>Post Holdings’ screen rank<br>Among 2,606 U.S. companies</span></div><div class="metric"><strong>182</strong><span>Spin-offs analyzed<br>Testing the separation thesis</span></div></div>
-<details class="method-note"><summary>What do these results measure?</summary><p><strong>The screen:</strong> 27% is the share of future activist targets captured in the highest-ranked 10% of companies. It measures ranking performance, not an investment return.</p><p><strong>The event study:</strong> +7.0% is the historical three-day return relative to the market across 227 campaigns. This is a separate analysis from the predictive screen.</p><p><strong>The case study:</strong> Post Holdings ranked seventh in a screen of 2,606 companies. The valuation and spin-off analysis test the investment argument after that initial selection.</p><a href="activist-case-study.html">Explore the methods and limitations ↗</a></details>
-<article class="monitor" id="monitor"><a class="app-frame" href="https://activist-monitor.streamlit.app/" aria-label="Open the live Activist Filing Monitor"><div class="frame-title"><span>ACTIVIST FILING MONITOR</span><span>LIVE APP ↗</span></div><img src="https://raw.githubusercontent.com/jamefoehner/activist-monitor/main/docs/screenshot.webp" alt="Activist Filing Monitor interface showing SEC filings and extracted investor demands" loading="lazy" width="1280" height="800"></a><div><span class="project-index mono">02 — Applied AI / Live application</span><h3>Read the filing.<br>Find the intent.</h3><p>A daily SEC filing monitor that extracts Item 4 and uses Claude to classify ten demand categories. Search roughly 2,600 companies, explore campaign histories, and check each label against the source text.</p><div class="monitor-stats"><div><strong>0.84</strong><span>Macro-F1</span></div><div><strong>76%</strong><span>Exact match</span></div><div><strong>89</strong><span>Hand-labeled test filings</span></div></div><p class="tiny">Exact match requires all ten labels to match for a filing; macro-F1 weights each category equally. Evaluated on original 13Ds; live amendments may differ. Governance and capital discipline remain weaker categories, so labels are presented for review.</p><div class="text-links"><a href="https://activist-monitor.streamlit.app/">Try the live app ↗</a><a href="https://github.com/jamefoehner/activist-monitor">View code ↗</a></div></div></article>
-</section></div>
-<section class="research" id="research"><div class="wrap"><div class="section-head"><div><p class="eyebrow">02 / Research notes</p><h2>What happens when<br>you test the assumptions?</h2></div><p>Three follow-up studies on model behavior, evaluation, and how information reaches markets.</p></div><div class="research-grid">
-<article class="research-card"><span class="mono">01 / Fine-tuning &amp; reinforcement learning</span><h3>When a model learns<br>to game the reward.</h3><p>I fine-tuned Qwen2.5-1.5B with LoRA, then tested GRPO rewards. From the base model, an accuracy reward produced all-zero answers on 66 of 89 filings while still reporting 87% field accuracy.</p><p class="finding">Fine-tuning: macro-F1 0.35 → 0.67.<br>Best RL run: 0.73; not statistically distinguishable from fine-tuning alone.</p><a href="https://github.com/jamefoehner/activist-target-screener/blob/main/docs/rl_reward_hacking.md">Read the study ↗</a></article>
-<article class="research-card"><span class="mono">02 / LLM evaluation</span><h3>Can language models<br>read between the boilerplate?</h3><p>I labeled 100 filings and tested whether models distinguish actual investor demands from legal boilerplate. Written labeling rules mattered more than moving to the larger model.</p><p class="finding">83% exact match on 86 scored filings.<br>Model disagreements helped identify six reference-label errors.</p><a href="https://github.com/jamefoehner/activist-target-screener/blob/main/docs/llm_eval_writeup.md">Read the benchmark ↗</a></article>
-<article class="research-card"><span class="mono">03 / Information diffusion</span><h3>Does the market<br>absorb the news at once?</h3><p>Across 225 campaigns, I tested whether post-filing drift concentrates where attention is low. The price-delay effect survived several robustness checks; illiquidity explained the apparent size effect.</p><p class="finding">The median campaign absorbed 46% of its measured move on days 0–1. The rest unfolded over the following three weeks.</p><a href="https://github.com/jamefoehner/activist-target-screener/blob/main/docs/diffusion_study.md">Read the analysis ↗</a></article>
-</div></div></section>
-<div class="wrap"><section class="more-projects" id="projects"><div class="section-head"><div><p class="eyebrow">03 / More projects</p><h2>A broader set of problems.</h2></div></div>
-<article class="project-row"><span class="mono">Jan – Apr 2026</span><div><h3>NBA Prediction AI</h3><p>A machine learning pipeline on roughly 80,000 rows of NBA play-by-play data. Gradient boosting predicts in-game win probability (ROC-AUC 0.84; Brier score 0.071), with play classification and player-stat predictions in a Streamlit app.</p></div><div class="tags"><span>Python</span><span>scikit-learn</span><span>Streamlit</span><span>Plotly</span></div></article>
-<article class="project-row"><span class="mono">Aug – Dec 2025</span><div><h3>Boston Airbnb Price Prediction</h3><p>Benchmarked five regression models on more than 3,500 listings. A tuned random forest reduced average error from roughly $110 to $75 and improved test R² from 0.12 to 0.48. Location and host listing count emerged as leading price drivers.</p></div><div class="tags"><span>Python</span><span>Random forest</span><span>Cross-validation</span><span>Geospatial analysis</span></div></article>
-<article class="project-row"><span class="mono">May – Jul 2025</span><div><h3>Aircraft Incident Database</h3><p>A normalized relational database with an R-based ETL pipeline and cloud-hosted MySQL. SQL views, stored procedures, and integrity checks support incident reporting and airline analysis.</p></div><div class="tags"><span>R</span><span>MySQL</span><span>SQL</span><span>ETL</span></div></article>
-</section>
-<section class="about" id="about"><div><p class="eyebrow">04 / About</p><h2>I like following a question<br>all the way through.</h2><p>My work spans data engineering, predictive modeling, and financial research. I’m interested in the whole process: collecting the data, building something useful, and understanding where the results stop being reliable.</p><p>In my Post Holdings research, the evidence challenged both my deleveraging and spin-off assumptions. Revising the thesis was as much a part of the project as building the model.</p><div class="education"><strong>Northeastern University</strong><p>Khoury College of Computer Sciences<br>B.S. in Data Science, expected May 2027 · Boston, MA</p></div></div><div><p class="eyebrow">Tools &amp; methods</p><div class="skill-row"><h3>Programming &amp; data</h3><p>Python, R, SQL, C++ · ETL · Relational databases · SEC EDGAR · WRDS / CRSP / Compustat</p></div><div class="skill-row"><h3>Machine learning</h3><p>scikit-learn · Gradient boosting · Random forests · Walk-forward validation · Model evaluation</p></div><div class="skill-row"><h3>Language models</h3><p>PyTorch · Hugging Face · LoRA fine-tuning · GRPO · Claude API · Benchmark design</p></div><div class="skill-row"><h3>Financial research</h3><p>Excel modeling · Comparable-company valuation · Sum-of-the-parts · Event studies</p></div></div></section>
-<section class="contact" id="contact"><div><p class="eyebrow">Let’s connect</p><h2>Have an interesting problem?</h2><p>I’m seeking full-time opportunities in AI, data science, and investment analytics.</p></div><div class="buttons"><a class="button" href="mailto:foehner.j@northeastern.edu">Email James ↗</a><a class="button secondary" href="James_Foehner_Resume.pdf">View résumé ↗</a></div></section>
-</div></main><footer class="footer wrap"><span>James Foehner · Boston, MA</span><div><a href="mailto:foehner.j@northeastern.edu">Email</a><a href="https://www.linkedin.com/in/james-foehner/">LinkedIn ↗</a><a href="https://github.com/jamefoehner">GitHub ↗</a><a href="#">Back to top ↑</a></div></footer>
-</body></html>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#">James Foehner</a>
+      <div class="navlinks">
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+
+    <!-- Intro -->
+    <div class="hero">
+      <h1>James<br>Foehner</h1>
+      <p class="lead">Data science student at Northeastern. I build machine learning models and AI tools that read SEC filings, rank companies, and turn the results into investment research.</p>
+      <div class="buttons">
+        <a class="button" href="James_Foehner_Resume.pdf">Résumé</a>
+        <a class="button secondary" href="https://github.com/jamefoehner">GitHub</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/james-foehner/">LinkedIn</a>
+        <a class="button secondary" href="mailto:foehner.j@northeastern.edu">Email</a>
+      </div>
+      <p class="status">Open to full-time roles starting May 2027 · Boston, MA</p>
+
+      <div class="results">
+        <div class="result">
+          <strong><mark>27%</mark></strong>
+          <p>of future activist targets caught in my screener’s top-ranked 10%</p>
+        </div>
+        <div class="result">
+          <strong><mark>0.84</mark></strong>
+          <p>macro-F1 for my live app that reads investor demands from new 13D filings</p>
+        </div>
+        <div class="result">
+          <strong><mark>7th</mark></strong>
+          <p>Post Holdings’ rank out of 2,606 companies, which became a full investment memo</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured projects -->
+    <section class="section" id="projects">
+      <div class="section-title">
+        <h2>Projects</h2>
+      </div>
+
+      <div>
+        <article class="project">
+          <p class="eyebrow">Predictive modeling &amp; investment research</p>
+          <h3>Activist Target Screener</h3>
+          <p>A research pipeline built from SEC filings and WRDS data. I screened U.S. companies for activist interest, tested the historical returns, and used the model to develop a Post Holdings investment thesis.</p>
+
+          <div class="figure">
+            <div class="chart-head">
+              <h4>Share of future targets in the top-ranked 10%</h4>
+              <span class="date">Out of sample, 2016–2025</span>
+            </div>
+            <div role="img" aria-label="Targets captured in the top 10 percent: random selection 10 percent, size-only baseline 5 percent, logistic regression 19 percent, gradient boosting 27 percent.">
+              <div class="bar-row"><span>Random</span><div class="bar-track"><div class="bar" style="--w:33.333%"></div></div><b>10%</b></div>
+              <div class="bar-row"><span>Size only</span><div class="bar-track"><div class="bar" style="--w:16.667%"></div></div><b>5%</b></div>
+              <div class="bar-row"><span>Logistic regression</span><div class="bar-track"><div class="bar" style="--w:63.333%"></div></div><b>19%</b></div>
+              <div class="bar-row best"><span>Gradient boosting</span><div class="bar-track"><div class="bar" style="--w:90%"></div></div><b><mark>27%</mark></b></div>
+            </div>
+            <p class="note">Walk-forward evaluation (AUC 0.73) on 27,834 test company-years, with a one-year gap between training and test data.</p>
+          </div>
+
+          <ul class="stats">
+            <li><strong>+7.0%</strong>3-day return vs. market, 227 campaigns</li>
+            <li><strong>7th</strong>Post Holdings’ rank of 2,606</li>
+            <li><strong>182</strong>Spin-offs analyzed</li>
+          </ul>
+
+          <details class="method-note">
+            <summary>What do these numbers measure?</summary>
+            <p><strong>The screen:</strong> 27% is the share of future activist targets captured in the highest-ranked 10% of companies. It measures ranking performance, not an investment return.</p>
+            <p><strong>The event study:</strong> +7.0% is the historical three-day return relative to the market across 227 campaigns. This is a separate analysis from the predictive screen.</p>
+            <p><strong>The case study:</strong> Post Holdings ranked seventh in a screen of 2,606 companies. The valuation and spin-off analysis test the investment argument after that initial selection.</p>
+          </details>
+
+          <p class="tags"><span>Python</span><span>SQL</span><span>CRSP / Compustat</span><span>Excel</span></p>
+          <div class="text-links">
+            <a href="activist-case-study.html">Read the case study</a>
+            <a href="post-holdings-memo.html">Investment memo</a>
+            <a href="https://github.com/jamefoehner/activist-target-screener">Code</a>
+            <a href="https://github.com/jamefoehner/activist-target-screener/tree/main/case_study">Excel model</a>
+          </div>
+        </article>
+
+        <article class="project" id="monitor">
+          <p class="eyebrow">Applied AI · Live app</p>
+          <h3>Activist Filing Monitor</h3>
+          <p>A daily SEC filing monitor that pulls Item 4 from each new 13D and uses Claude to classify the investor’s demands into ten categories. Search roughly 2,600 companies, browse campaign histories, and check every label against the source text.</p>
+
+          <a class="screenshot" href="https://activist-monitor.streamlit.app/" aria-label="Open the live Activist Filing Monitor">
+            <img src="https://raw.githubusercontent.com/jamefoehner/activist-monitor/main/docs/screenshot.webp" alt="Activist Filing Monitor interface showing SEC filings and extracted investor demands" loading="lazy" width="1280" height="800">
+          </a>
+
+          <ul class="stats">
+            <li><strong>0.84</strong>Macro-F1</li>
+            <li><strong>76%</strong>Exact match on all ten labels</li>
+            <li><strong>89</strong>Hand-labeled test filings</li>
+          </ul>
+          <p class="note">Evaluated on original 13Ds; live amendments may differ. Governance and capital discipline remain weaker categories, so labels are shown for review.</p>
+
+          <p class="tags"><span>Python</span><span>Claude API</span><span>Streamlit</span><span>SEC EDGAR</span></p>
+          <div class="text-links">
+            <a href="https://activist-monitor.streamlit.app/">Try the live app</a>
+            <a href="https://github.com/jamefoehner/activist-monitor">Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section class="section" id="research">
+      <div class="section-title">
+        <h2>Research</h2>
+        <p>Follow-up studies on model behavior, evaluation, and how information reaches markets.</p>
+      </div>
+
+      <div>
+        <article class="study">
+          <div>
+            <p class="eyebrow">Fine-tuning &amp; reinforcement learning</p>
+            <h3>When a model learns to game the reward</h3>
+            <p>I fine-tuned Qwen2.5-1.5B with LoRA, then tested GRPO rewards. From the base model, an accuracy reward produced all-zero answers on 66 of 89 filings while still reporting 87% field accuracy.</p>
+            <a href="https://github.com/jamefoehner/activist-target-screener/blob/main/docs/rl_reward_hacking.md">Read the study</a>
+          </div>
+          <p class="finding">Fine-tuning raised macro-F1 from 0.35 to 0.67. The best RL run (0.73) was not statistically distinguishable from fine-tuning alone.</p>
+        </article>
+
+        <article class="study">
+          <div>
+            <p class="eyebrow">LLM evaluation</p>
+            <h3>Can language models read between the boilerplate?</h3>
+            <p>I labeled 100 filings and tested whether models can tell real investor demands from legal boilerplate. Written labeling rules mattered more than moving to a larger model.</p>
+            <a href="https://github.com/jamefoehner/activist-target-screener/blob/main/docs/llm_eval_writeup.md">Read the benchmark</a>
+          </div>
+          <p class="finding">83% exact match on 86 scored filings. Model disagreements surfaced six errors in the reference labels.</p>
+        </article>
+
+        <article class="study">
+          <div>
+            <p class="eyebrow">Information diffusion</p>
+            <h3>Does the market absorb the news at once?</h3>
+            <p>Across 225 campaigns, I tested whether post-filing drift concentrates where attention is low. The price-delay effect survived several robustness checks; illiquidity explained the apparent size effect.</p>
+            <a href="https://github.com/jamefoehner/activist-target-screener/blob/main/docs/diffusion_study.md">Read the analysis</a>
+          </div>
+          <p class="finding">The median campaign absorbed 46% of its measured move on days 0–1; the rest played out over the next three weeks.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Other projects -->
+    <section class="section" id="other-projects">
+      <div class="section-title">
+        <h2>More projects</h2>
+      </div>
+
+      <div>
+        <article class="row">
+          <span class="date">Jan – Apr 2026</span>
+          <div>
+            <h3>NBA Prediction AI</h3>
+            <p>A machine learning pipeline on roughly 80,000 rows of NBA play-by-play data. Gradient boosting predicts in-game win probability (ROC-AUC 0.84; Brier score 0.071), with play classification and player-stat predictions in a Streamlit app.</p>
+            <p class="tags"><span>Python</span><span>scikit-learn</span><span>Streamlit</span><span>Plotly</span></p>
+          </div>
+        </article>
+
+        <article class="row">
+          <span class="date">Aug – Dec 2025</span>
+          <div>
+            <h3>Boston Airbnb Price Prediction</h3>
+            <p>Benchmarked five regression models on more than 3,500 listings. A tuned random forest cut average error from roughly $110 to $75 and raised test R² from 0.12 to 0.48. Location and host listing count were the leading price drivers.</p>
+            <p class="tags"><span>Python</span><span>Random forest</span><span>Cross-validation</span><span>Geospatial analysis</span></p>
+          </div>
+        </article>
+
+        <article class="row">
+          <span class="date">May – Jul 2025</span>
+          <div>
+            <h3>Aircraft Incident Database</h3>
+            <p>A normalized relational database with an R-based ETL pipeline and cloud-hosted MySQL. SQL views, stored procedures, and integrity checks support incident reporting and airline analysis.</p>
+            <p class="tags"><span>R</span><span>MySQL</span><span>SQL</span><span>ETL</span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section-title">
+        <h2>About</h2>
+      </div>
+
+      <div class="about-text">
+        <p>My work spans data engineering, predictive modeling, and financial research. I like the whole process: collecting the data, building something useful, and finding where the results stop being reliable.</p>
+        <p>In my Post Holdings research, the evidence challenged both my deleveraging and spin-off assumptions. Revising the thesis was as much a part of the project as building the model.</p>
+
+        <div class="facts">
+          <div>
+            <h4>Education</h4>
+            <p>Northeastern University, Khoury College of Computer Sciences<br>B.S. in Data Science, expected May 2027</p>
+          </div>
+          <div>
+            <h4>Programming &amp; data</h4>
+            <p>Python, R, SQL, C++, ETL, relational databases, SEC EDGAR, WRDS / CRSP / Compustat</p>
+          </div>
+          <div>
+            <h4>Machine learning</h4>
+            <p>scikit-learn, gradient boosting, random forests, walk-forward validation, model evaluation</p>
+          </div>
+          <div>
+            <h4>Language models</h4>
+            <p>PyTorch, Hugging Face, LoRA fine-tuning, GRPO, Claude API, benchmark design</p>
+          </div>
+          <div>
+            <h4>Financial research</h4>
+            <p>Excel modeling, comparable-company valuation, sum-of-the-parts, event studies</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="section-title">
+        <h2>Contact</h2>
+      </div>
+
+      <div>
+        <p>I’m looking for full-time roles in AI, data science, and investment analytics. The fastest way to reach me is email.</p>
+        <a class="contact-email" href="mailto:foehner.j@northeastern.edu">foehner.j@northeastern.edu</a>
+        <div class="buttons">
+          <a class="button" href="James_Foehner_Resume.pdf">Download résumé</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/james-foehner/">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© 2026 James Foehner</span>
+    <div>
+      <a href="https://github.com/jamefoehner">GitHub</a>
+      <a href="https://www.linkedin.com/in/james-foehner/">LinkedIn</a>
+      <a href="#">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
